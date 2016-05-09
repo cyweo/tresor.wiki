@@ -1,0 +1,15 @@
+Status:
+* *Version 1:*
+** technos: 
+*** AngularJS
+*** Boostrap
+*** JQuery (for Bootstrap)
+*** HTML + CSS
+
+Roadmap:
+* *Version 2:*
+** technos:
+*** AngularJS
+*** Angular Material instead of Bootstrap
+*** Delete JQuery use
+*** HTML + CSS
